@@ -364,7 +364,7 @@ export default function ProposalPage() {
                     • <strong>Billing Commencement:</strong> Monthly maintenance charges commence only after production deployment.
                   </p>
                   <p>
-                    • <strong>Exclusions:</strong> Major new feature development, complete redesigns, mobile apps, and work beyond the 8-hour support scope will be quoted separately. Standard business-hours technical support applies (24/7 live human support or guaranteed uninterrupted service is not included).
+                    • <strong>Exclusions:</strong> Major new feature development, complete redesigns, mobile apps, and work beyond the 8-hour support scope will be quoted separately. Uploading or managing videos, study files, and documents, as well as day-to-day administrative operations or real-time technical assistance required during or after live classes, are the client&apos;s responsibility and are not covered under monthly maintenance. If dedicated live-class or operational assistance is required, the client will need to hire dedicated staff or engage the developer separately at an agreed negotiated cost. Standard business-hours technical support applies (24/7 live human support or guaranteed uninterrupted service is not included).
                   </p>
                 </div>
               </CardContent>

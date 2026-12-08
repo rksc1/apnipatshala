@@ -149,5 +149,6 @@ export const commercialTermsList = [
   "Applicable taxes (such as GST) are excluded unless expressly stated.",
   "Video storage and streaming bandwidth are billed by the provider according to actual usage.",
   "Teaching equipment, studio hardware, faculty salaries, and marketing expenses are excluded.",
+  "Uploading videos/files/documents and live-class or post-class admin/technical support are handled by the client (or via separate staff/negotiated engagement) and are excluded from monthly maintenance.",
   "Final functionality and delivery schedule are subject to written scope approval.",
 ];
