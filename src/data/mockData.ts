@@ -484,7 +484,7 @@ export const studentDashboardMock = {
     name: "Aarav Sharma",
     rollId: "EDU-2026-1048",
     batch: "JEE Preparation (Target 2027)",
-    email: "aarav.sharma@student.edurise.in",
+    email: "aarav.sharma@student.personalpatshala.in",
     phone: "+91 98112 45890",
     city: "New Delhi",
     attendancePercent: 92,

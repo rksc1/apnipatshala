@@ -105,7 +105,7 @@ export function HeroSection() {
               <div className="relative aspect-[16/11] w-full overflow-hidden rounded-xl bg-slate-100">
                 <Image
                   src="/images/hero-educator.jpg"
-                  alt="Educator teaching physics concepts on a digital smartboard at EduRise Academy"
+                  alt={`Educator teaching physics concepts on a digital smartboard at ${brandConfig.name}`}
                   fill
                   priority
                   sizes="(max-width: 1024px) 100vw, 50vw"

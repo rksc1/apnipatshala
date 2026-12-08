@@ -30,16 +30,16 @@ export interface BrandConfig {
 }
 
 export const brandConfig: BrandConfig = {
-  name: "EduRise Academy",
-  shortName: "EduRise",
-  logoInitials: "ER",
+  name: "Personal Patshala",
+  shortName: "Personal Patshala",
+  logoInitials: "PP",
   tagline: "Your Ambition. Our Guidance. Your Success.",
   subTagline:
     "Learn from experienced educators through live interactive classes, recorded video lectures, comprehensive study materials and structured test series — all in one place.",
   establishedYear: "2026",
   contact: {
     phone: "+91 98765 43210",
-    email: "admissions@eduriseacademy.in",
+    email: "admissions@personalpatshala.in",
     address: "Academic Block B, Sector 18, Rohini, New Delhi — 110089",
     supportHours: "Mon – Sat, 9:00 AM – 7:00 PM IST",
   },
@@ -47,7 +47,7 @@ export const brandConfig: BrandConfig = {
     enabled: true,
     number: "919876543210",
     defaultMessage:
-      "Hello, I have reviewed the EduRise Academy interactive prototype and project proposal and would like to discuss next steps.",
+      "Hello, I have reviewed the Personal Patshala interactive prototype and project proposal and would like to discuss next steps.",
   },
   proposal: {
     enabled: true,

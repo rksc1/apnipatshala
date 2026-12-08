@@ -33,6 +33,7 @@ import {
 import { DualModeBar, FloatingProposalButton } from "@/components/layout/DualModeBar";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
+import { brandConfig } from "@/config/site";
 import {
   adminMockData,
   coursesData,
@@ -265,7 +266,7 @@ export default function AdminDashboardDemoPage() {
               <p className="text-xs font-bold uppercase tracking-wider text-slate-400">
                 Institute Control Panel
               </p>
-              <p className="text-sm font-bold text-[#14213D]">EduRise Admin</p>
+              <p className="text-sm font-bold text-[#14213D]">{brandConfig.shortName} Admin</p>
             </div>
             <nav className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-1 gap-1">
               {adminNav.map((item) => {
